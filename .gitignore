@@ -1,0 +1,11 @@
+﻿.venv/
+venv/
+.gradio/
+__pycache__/
+*.pyc
+.env
+.env.*
+.webui_secret_key
+*.log
+.DS_Store
+Thumbs.db

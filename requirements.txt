@@ -1,0 +1,5 @@
+﻿gradio
+requests
+pypdf
+python-docx
+openpyxl
