@@ -16,4 +16,4 @@ O sistema permite carregar documentos PDF, TXT, DOCX, CSV e XLSX e conversar com
 
 ## Objetivo
 
-Projeto pessoal de aprendizado e desenvolvimento na área de Tecnologia da Informação.
+Projeto pessoal de aprendizado e desenvolvimento na área de TI.
